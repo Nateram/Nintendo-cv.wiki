@@ -1,1 +1,1 @@
-Welcome to the Nintendo-cv wiki!
+Manual User Nintendo (https://github.com/Nateram/Nintendo-cv/wiki/Manual-Nintendo-Admin)
